@@ -1,0 +1,12 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
